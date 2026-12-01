@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T22:09:09.067Z",
-  "count": 111,
+  "updatedAt": "2026-12-01T13:15:23.510Z",
+  "count": 120,
   "highSchoolCount": 5,
   "items": [
     {
@@ -152,6 +152,30 @@
       "daysLeft": 0,
       "srcUrl": "https://ewp.saramin.co.kr",
       "aplyQlfcCn": "1. 신입직원(대졸수준 일반/보훈)\r\n○ 공통 지원자격\r\n- 학력·연령·성별 : 제한없음 (단, 당사 정년 만 60세 이상인 자는 지원 불가)\r\n- 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n※ 현역의 경우, 최종합격자 발표일 이전에 전역 가능한 자\r\n- 2027년 입사일부터 당사 근무가 가능한 자\r\n- 당사 인사관리규정 제16조(신규채용자의 결격사유) 미해당자\r\n- 각종 자격 요건 구비시점 : 지원서 접수 마감일 기준\r\n\r\n○ 일반전형 필수 지원자격\r\n- 어학(외국어) : TOEIC 700점 이상 (단, 보훈 및 장애인, 전문자격증 소지자 면제, 일반전형 및 구분전형 여부 무관)\r\n※ 기본자격 대상 어학(영어) : TOEIC, TOEIC-S, New TEPS, TEPS-S, OPIC)\r\n\r\n○ 보훈전형 필수 지원자격\r\n- 「국가유공자 등 예우 및 지원에 관한 법률」 등 보훈관계 법률에 의거 등록된 취업지원(보훈)대상자\r\n- 어학(외국어) : 제한 없음 \r\n\r\n2. 신입직원(고졸 일반)\r\n- 연령·성별·전공·어학(외국어) : 제한 없음(단, 당사 정년 만 60세 이상인 자는 지원 불가)\r\n- 학력 : 최종학력이 ‘고등학교 졸업 또는 졸업예정' 인 자(자세한 사항은 공고문 참고)\r\n※ 고등학교 검정고시 합격자, 대학 중퇴·재학·휴학 중인 자 포함\r\n※ 전문대·대학 졸업자 또는 졸업 예정자(최종학기를 이수·등록한 자) 지원 불가\r\n- 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n※ 현역의 경우, 최종합격자 발표일 이전에 전역 가능한 자\r\n- 2027년 입사일부터 당사 근무가 가능한 자\r\n- 당사 인사관리규정 제16조(신규채용자의 결격사유) 미해당자\r\n- 각종 자격 요건 구비시점 : 지원서 접수 마감일 기준\r\n\r\n※ 그 외 자세한 사항은 공고문 참고",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307632,
+      "orgName": "한국수자원공사",
+      "orgCode": "C0221",
+      "title": "[한국수자원공사] 낙동강보관리단 특수직(기술관리_댐부대시설관리) 채용 공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-15",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "대구",
+      "ncsNm": "건설,기계,전기.전자,정보통신,환경.에너지.안전",
+      "jobTrack": "토목",
+      "totalCount": 7,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 14,
+      "srcUrl": "https://k-water.recruiter.co.kr/",
+      "aplyQlfcCn": "□ 연령, 성별, 학력 제한 없음\r\n□ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외)\r\n□ 우리 공사 인사규정에 의한 결격사유가 없는 자\r\n□ 채용예정일로부터 현업 근무가 가능한 자",
       "isExcludedHireType": false
     },
     {
@@ -755,6 +779,78 @@
       "isExcludedHireType": false
     },
     {
+      "sn": 307672,
+      "orgName": "근로복지공단",
+      "orgCode": "C0035",
+      "title": "[근로복지공단] 2027년 의료직(간호사) 채용 공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "정규직",
+      "recrutSeNm": "신입",
+      "workRgnNm": "대구,인천,대전,경기,강원,전남광주,경남",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 111,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.comwel.or.kr/recruit/hp/main.do",
+      "aplyQlfcCn": "ㅇ 채용분야 응시자격\r\n - (일반전형) 간호사 면허 소지자 또는 '27. 2월 간호학과 졸업예정자(단, 졸업예정자는 '27년 간호사면허증 미취득 시 최종합격 취소)\r\n - (보훈전형) 간호사 면허 소지자로서 「국가유공자 등 예우 및 지원에 관한 법률」 등 보훈관계법률에 따른 취업지원대상자로 국가보훈부의 추천을 받은 자\r\n - (장애전형) 간호사 면허 소지자로서 「장애인 고용촉진 및 직업재활법 시행령」 제3조·제4조에 따른 장애인\r\n* 모든 전형 응시자격은 응시원서 마감일 기준\r\nㅇ 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\nㅇ 연령요건 : 연령제한 없음(단, 임용일 기준 만 60세 미만(정년)인 자)\r\nㅇ 기타 : 임용예정일 즉시 근무가 가능한 자",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307661,
+      "orgName": "근로복지공단",
+      "orgCode": "C0035",
+      "title": "[안산병원] 별정직 의사(직업환경의학과) 채용 공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "정규직",
+      "recrutSeNm": "신입",
+      "workRgnNm": "경기",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.comwel.or.kr/recruit/hp/main.do",
+      "aplyQlfcCn": "ㅇ 채용분야별 응시자격 : 직업환경의학과 전문의 자격 소지자\r\n* 응시자격은 응시원서 마감일 기준\r\nㅇ 병역사항: 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는자\r\n※ 현재 군복무 중인 경우 임용예정일 이전 전역이 가능한자\r\nㅇ 기타: 임용예정일 즉시 근무가 가능한 자\r\n※ 임용예정일은 공단 사정에 따라 변경될 수 있음\r\nㅇ 연령요건 : 제한없음",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307659,
+      "orgName": "근로복지공단",
+      "orgCode": "C0035",
+      "title": "[안산병원] 별정직 의사(병동당직의) 채용 공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "정규직",
+      "recrutSeNm": "신입",
+      "workRgnNm": "경기",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.comwel.or.kr/recruit/hp/main.do",
+      "aplyQlfcCn": "ㅇ 채용분야 응시자격: 「의료법」상 의사 면허 소지자\r\n* 모든 전형 응시자격은 응시원서 마감일 기준\r\nㅇ 병역사항: 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n※ 현재 군복무 중인 경우 임용예정일 이전 전역이 가능한 자\r\nㅇ 기타: 임용예정일 즉시 근무가 가능한 자\r\n※ 임용일은 공단 사정에 따라 변경될 수 있음\r\nㅇ 연령요건 : 제한 없음",
+      "isExcludedHireType": false
+    },
+    {
       "sn": 307592,
       "orgName": "근로복지공단",
       "orgCode": "C0035",
@@ -1256,6 +1352,126 @@
       "daysLeft": 0,
       "srcUrl": "https://www.nps.or.kr/pnsgdnc/hiregdnc/getOHAE0005M0.do?menuId=MN24000970",
       "aplyQlfcCn": "ㅇ 공통 자격요건\r\n - 성별·연령·학력 등 제한 없음\r\n     * ‘만 60세 도달자’는 공단 규정에 따라 계약해지 가능\r\n - 「금융위원회의 설치 등에 관한 법률」에 따른 금융감독원으로부터 면직 또는 정직의 징계 요구를 받은 이력이 없는 사람\r\n - 공단 「인사규정」 제11조(결격사유)에 해당하지 않는 사람\r\n\r\nㅇ 경력요건(경력산정 기준일 : 공고 시작일)\r\n\r\n - (컴플라이언스) 공고일 현재 국내 변호사 자격 소지자로서, 국내 변호사 자격 취득 이후 법무경력* 또는 국내 변호사 자격 취득 이전과 이후의 투자실무경력**을 합산하여 3년 이상인 자\r\n - (국내 변호사) 공고일 현재 국내 변호사 자격 소지자로서, 국내 변호사 자격 취득 이후 법무경력* 또는 투자실무경력**을 합산하여 3년 이상인 자 \r\n\r\n* 법무경력: 변호사법에 따라 변호사 자격을 취득한 후 법률자문, 소송 등을 수행한 경력\r\n ㅇ (국내 변호사 자격) 사법시험에 합격하여 사법연수원 과정을 마친 자 또는 변호사 시험에 합격한 자 <변호사시험 합격 후 6개월 실무수습기간은 경력기간에 포함>\r\n\r\n** 투자실무경력: 금융 관련 법률에서 규정한 국내·외 금융회사(투·융자 기구) 및 법률에 따라 설립된 기금(공제회) 등에서 컴플라이언스, 리스크관리(심사), 내부감사, 자산배분(포트폴리오 관리), 운용(금융투자상품 및 그 밖의 대체투자), 평가(신용, 성과) 및 투자자산 회계처리 등의 경력\r\n\r\n※ 지원서에 경력사항 작성 시 투자실무 관련 수행내용을 상세히 기재하여야 하며, 추후 제출하는 ‘경력증명서’ 상에도 직무내용이 명확히 기재되어 있어야 함\r\n\r\n※ 지원자격 등 세부사항은 첨부 채용공고문에 따름",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307680,
+      "orgName": "국립공원공단",
+      "orgCode": "C0021",
+      "title": "2027년 지리산생태탐방원 국립공원지킴이 모집",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "전남광주",
+      "ncsNm": "환경.에너지.안전",
+      "jobTrack": "시설",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020136",
+      "aplyQlfcCn": "○ 학력·전공, 나이 제한 없음(만18세이상)\r\n○ 공단 인사규정 제18조(결격사유)에 해당하지 않는 자\r\n○ 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조)\r\n○ 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조)",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307664,
+      "orgName": "한국보훈복지의료공단",
+      "orgCode": "C0203",
+      "title": "[부산보훈병원] 청년인턴(체험형-일반) 긴급채용공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "청년인턴(체험형)",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "부산",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191854",
+      "aplyQlfcCn": "가. 일반(행정보조)\r\n- 보건의료정보관리사 면허증 소지자\r\n나. 공통사항\r\n-공단 인사규정 제18조에 정한 결격 사유에 해당하지 않는 자\r\n- 15세 이상, 34세 이하(청년고용촉진특별법 시행력 제2조)\r\n-부산보훈병원 타공고 중복지원 불가(중복지원시 서류심사 불합격할 수 있음)\r\n※전 항을 모두 충족해야함",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307663,
+      "orgName": "한국보훈복지의료공단",
+      "orgCode": "C0203",
+      "title": "[부산보훈병원] 전문의(피부과) 긴급채용공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "부산",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191853",
+      "aplyQlfcCn": "가. 피부과 전문의 자격증 소지자\r\n나. 공통\r\n-공단 인사규정 제18조에 정한 결격 사유에 해당하지 않는 자\r\n-공단 업무지원직 인사관리 시행세칙 제13조에 따른 정년(만60세)에 도달하지 않은 자\r\n-부산보훈병원 타공고 중복지원 불가(중복지원시 서류심사 불합격할 수 있음)\r\n※전 항을 모두 충족해야함",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307662,
+      "orgName": "한국보훈복지의료공단",
+      "orgCode": "C0203",
+      "title": "[부산보훈병원] 전문의(영상의학과) 긴급채용공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "부산",
+      "ncsNm": "보건.의료",
+      "jobTrack": "보건복지",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191852",
+      "aplyQlfcCn": "가. 영상의학과 전문의 자격증 소지자\r\n나. 공통\r\n-공단 인사규정 제18조에 정한 결격 사유에 해당하지 않는 자\r\n-공단 업무지원직 인사관리 시행세칙 제13조에 따른 정년(만60세)에 도달하지 않은 자\r\n-부산보훈병원 타공고 중복지원 불가(중복지원시 서류심사 불합격할 수 있음)\r\n※전 항을 모두 충족해야함",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307643,
+      "orgName": "국립공원공단",
+      "orgCode": "C0021",
+      "title": "[치악산] 2027년 치악산사무소 국립공원지킴이(직접일자리사업) 모집 공고",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "강원",
+      "ncsNm": "경비.청소",
+      "jobTrack": "시설",
+      "totalCount": 7,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 10,
+      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020134",
+      "aplyQlfcCn": "- 학력·전공, 나이 제한 없음(만18세이상)\r\n- 공단 인사규정 제18조(결격사유)에 해당하지 않는 자\r\n- 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조)\r\n- 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조)",
       "isExcludedHireType": false
     },
     {
@@ -2686,58 +2902,6 @@
     }
   ],
   "closedItems": [
-    {
-      "sn": 303969,
-      "orgName": "한국전력공사",
-      "orgCode": "C0247",
-      "title": "2026년 제2차 장애인 체험형 인턴 채용공고 [인천본부]",
-      "startDate": "2026-08-18",
-      "endDate": "2026-09-01",
-      "hireTypeNm": "청년인턴(체험형)",
-      "recrutSeNm": "신입",
-      "workRgnNm": "인천,경기",
-      "ncsNm": "경영.회계.사무",
-      "jobTrack": "사무",
-      "totalCount": 8,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "http://recruit.kepco.co.kr/sangsi",
-      "aplyQlfcCn": "□ 지원자격 : 「장애인고용촉진 및 직업재활법」 제2조 및 동법 시행령 제3조에 해당자\r\n□ 학력, 연령, 자격증, 외국어 : 제한없음\r\n□ 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n□ 기타 : \"근무시작일\" 부터 근무 가능한 자\r\n※ 상세내용 : 채용공고문 참조(붙임)",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-02T02:07:51.112Z"
-    },
-    {
-      "sn": 303968,
-      "orgName": "한국서부발전(주)",
-      "orgCode": "C0082",
-      "title": "2026년도 하반기 직무전문가(사내변호사) 모집공고",
-      "startDate": "2026-08-18",
-      "endDate": "2026-09-01",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "경력",
-      "workRgnNm": "충남",
-      "ncsNm": "법률.경찰.소방.교도.국방",
-      "jobTrack": "사무",
-      "totalCount": 1,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://iwest.machuda.kr",
-      "aplyQlfcCn": "○ 자격요건\r\n[학력] 제한없음\r\n[연령] 제한없음(단, 만 60세 이상 지원불가) ※ 당사 취업규칙 제59조(정년퇴직)에 의거 만60세 정년퇴직\r\n[어학] 제한없음\r\n[병역]\r\n＊병역기피사실이 없는 자\r\n＊현역의 경우 최종합격자 입사일 이전에 전역 가능한 자\r\n[기타]\r\n＊당사 신규채용에 결격사유가 없는 자(인사관리규정 제10조)\r\n＊회사가 정한 입사일부터 근무 가능한 자\r\n\r\n[자격사항]\r\n1. 변호사\r\n① 국내변호사 자격증 소지자로 실무경력 7년이상\r\n-사법연수원 교육기간, 의무연수기간은 제외\r\n※ 법무법인(로펌) 및 일반기업 사내변호사 경력 모두 인정\r\n② (결격사유) 변호사법 제90조에 따른 징계를 받았거나 변호사법 위반으로 형이 확정된 후 그 종료일로부터 3년이 경과하지 아니한 자",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-02T02:07:51.112Z"
-    },
     {
       "sn": 303990,
       "orgName": "한전KDN",
