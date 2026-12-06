@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:50:17.957Z",
+  "updatedAt": "2026-12-06T04:59:06.965Z",
   "count": 106,
   "highSchoolCount": 4,
   "items": [
@@ -2563,32 +2563,6 @@
     }
   ],
   "closedItems": [
-    {
-      "sn": 304331,
-      "orgName": "한국보훈복지의료공단",
-      "orgCode": "C0203",
-      "title": "[광주보훈병원] 전문의(정형외과) 직원 채용 공고",
-      "startDate": "2026-08-27",
-      "endDate": "2026-09-06",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "전남광주",
-      "ncsNm": "보건.의료",
-      "jobTrack": "보건복지",
-      "totalCount": 1,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=188885",
-      "aplyQlfcCn": "* 전문의(정형외과) (1)\r\n(필수) 의사 면허증 소지자\r\n(필수) 정형외과 전문의 자격증 소지자\r\n\r\n[공통 사항]\r\n(필수) 공단 인사규정 제18조(결격사유 및 임용취소)에 해당되지 않는 자\r\n ※ 만 60세 이상자(정년초과자) 지원 가능",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-07T02:03:09.135Z"
-    },
     {
       "sn": 304179,
       "orgName": "한전KDN",
