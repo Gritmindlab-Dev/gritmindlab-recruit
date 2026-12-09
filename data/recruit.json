@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T21:13:00.780Z",
-  "count": 94,
+  "updatedAt": "2026-12-09T08:44:10.093Z",
+  "count": 96,
   "highSchoolCount": 2,
   "items": [
     {
@@ -846,6 +846,30 @@
       "isExcludedHireType": false
     },
     {
+      "sn": 307968,
+      "orgName": "국립공원공단",
+      "orgCode": "C0021",
+      "title": "[가야산생태탐방원] 2027년 가야산생태탐방원 국립공원지킴이-1차 채용",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-21",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "경북",
+      "ncsNm": "환경.에너지.안전",
+      "jobTrack": "시설",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 12,
+      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020149",
+      "aplyQlfcCn": "- 학력·전공, 나이 제한 없음(만18세이상)\r\n- 공단 인사규정 제18조(결격사유)에 해당하지 않는 자\r\n- 소득·자산 기준초과자는 참여 제한(세부사항 공고문 참조)\r\n- 직접일자리사업 반복 및 중복 참여자는 참여 제한(세부사항 공고문 참조)",
+      "isExcludedHireType": false
+    },
+    {
       "sn": 307948,
       "orgName": "한국보훈복지의료공단",
       "orgCode": "C0203",
@@ -867,6 +891,30 @@
       "daysLeft": 9,
       "srcUrl": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=192187",
       "aplyQlfcCn": "· 청년인턴직(임상병리사) (4)\r\n (필수) 임상병리사 면허증 소지자\r\n\r\n· 청년인턴직(작업치료사) (1)\r\n (필수) 작업치료사 면허증 소지자\r\n\r\n· 청년인턴직(일반-행정보조) (13)\r\n (우대) 간호사, 간호조무사 등 병원 관련 자격증 소지자\r\n\r\n※ 공통 필수사항\r\n (필수) 공단 인사규정 제18조(결격사유 및 임용취소)에 해당되지 않는 자\r\n (필수) 임용일 기준 만15세 이상, 만34세 이하(청년고용촉진특별법 시행령 제2조)",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 307941,
+      "orgName": "건강보험심사평가원",
+      "orgCode": "C0006",
+      "title": "2027년 건강보험심사평가원 체험형 인턴(장애) 채용 공고",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-23",
+      "hireTypeNm": "비정규직,청년인턴(체험형)",
+      "recrutSeNm": "신입",
+      "workRgnNm": "서울,부산,대구,인천,대전,경기,강원,전북,전남광주,경남,제주",
+      "ncsNm": "경영.회계.사무",
+      "jobTrack": "사무",
+      "totalCount": 70,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 14,
+      "srcUrl": "https://www.hira.or.kr/re/recruit/recruitAdList.do?pgmid=HIRAA040078000000&WT.gnb=%EC%B1%84%EC%9A%A9%EA%B3%B5%EA%B3%A0",
+      "aplyQlfcCn": "○ 「장애인고용촉진 및 직업재활법」 제2조에 따른 장애인 또는 중증장애인\r\n- 「장애인복지법 시행령」 제2조에 따른 장애인 기준에 해당하는 사람 또는\r\n- 「국가유공자 등 예우 및 지원에 관한 법률 시행령」 제14조제3항(「보훈보상대상자 지원에 관한 법률 시행령」 제8조에 따라 준용되는 경우 포함)에 따른 상이등급 기준에 해당하는 사람\r\n○ 대한민국 국적을 가진 자\r\n○ 「병역법」 제76조의 병역의무 불이행자에 해당하지 않는자\r\n※ 군필, 미필, 면제 및 임용(예정)일 전날('27. 2. 4.)까지 전역 예정인 자는 지원 가능\r\n○ 임용예정일('27. 2. 5.)부터 근무가 가능한 자\r\n○ 「공직자윤리법」 제17조(퇴직공직자의 취업제한)에 해당하지 않는 자\r\n○ 우리 원 「인사규정」 제14조(결격사유)에 해당하지 않는 자\r\n○ '26. 3. 12. 이후 우리 원 인턴으로 임용된 이력이 없는자",
       "isExcludedHireType": false
     },
     {
@@ -2271,136 +2319,6 @@
     }
   ],
   "closedItems": [
-    {
-      "sn": 304267,
-      "orgName": "한국동서발전(주)",
-      "orgCode": "C0066",
-      "title": "한국동서발전(주) 2026년 사회형평 신입직원(대졸수준(보훈/장애)) 선발",
-      "startDate": "2026-08-26",
-      "endDate": "2026-09-09",
-      "hireTypeNm": "정규직",
-      "recrutSeNm": "신입",
-      "workRgnNm": "울산,경기,강원,충북,충남,전남광주,제주",
-      "ncsNm": "경영.회계.사무,화학,정보통신",
-      "jobTrack": "사무",
-      "totalCount": 9,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://ewp.saramin.co.kr",
-      "aplyQlfcCn": "□ 신입직원(대졸수준 보훈/장애)\r\n○ 전형별 필수자격\r\n※ 보훈 : 「국가유공자 등 예우 및 지원에 관한 법률」 등 보훈관계 법률에 의거 등록된 취업지원(보훈)대상자\r\n※ 장애 : 「장애인 고용촉진 및 직업재활법」에 의한 장애인 등록자\r\n○ 공통자격\r\n- 학력·연령·성별 : 제한없음 (단, 당사 정년 만 60세 이상인 자는 지원 불가)\r\n- 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n※ 현역의 경우, 최종합격자 발표일 이전에 전역 가능한 자\r\n- 어학(외국어) : 제한 없음(보훈·장애인 면제)\r\n- 2026년 입사일부터 당사 근무가 가능한 자\r\n- 당사 인사관리규정 제16조(신규채용자의 결격사유)에 해당하지 않는 자\r\n- 자격 요건 구비시점 : 입사지원서 접수 마감일 기준\r\n\r\n※ 그 외 자세한 사항은 공고문 참고",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-10T02:17:10.101Z"
-    },
-    {
-      "sn": 304225,
-      "orgName": "한국전력공사",
-      "orgCode": "C0247",
-      "title": "2026년 제3차 장애인 체험형 인턴 채용공고 [경기북부본부]",
-      "startDate": "2026-08-25",
-      "endDate": "2026-09-09",
-      "hireTypeNm": "청년인턴(체험형)",
-      "recrutSeNm": "신입",
-      "workRgnNm": "경기",
-      "ncsNm": "경영.회계.사무",
-      "jobTrack": "사무",
-      "totalCount": 7,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "http://recruit.kepco.co.kr/sangsi",
-      "aplyQlfcCn": "○ 자격 : 「장애인고용촉진 및 직업재활법」 제2조 및 동법 시행령 제3조 해당자\r\n○ 학력 및 연령 : 제한 없음\r\n○ 병역 : 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n○ 기타\r\n - 근무시작일부터 근무 가능한 자\r\n※ 자세한 사항은 붙임의 채용공고문 참조",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-10T02:17:10.101Z"
-    },
-    {
-      "sn": 304276,
-      "orgName": "한국수자원공사",
-      "orgCode": "C0221",
-      "title": "[한국수자원공사] 제주지역협력본부 한림·한경 및 대정·안덕 유수율 유지관리사업 특수직(기술관리_건설사업) 채용 공고",
-      "startDate": "2026-08-26",
-      "endDate": "2026-09-09",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "제주",
-      "ncsNm": "사업관리,건설,기계,전기.전자,정보통신,환경.에너지.안전",
-      "jobTrack": "사무",
-      "totalCount": 1,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://k-water.recruiter.co.kr",
-      "aplyQlfcCn": "□ 연령, 성별, 학력 제한 없음\r\n□ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외)\r\n□ 우리 공사 인사규정에 의한 결격사유가 없는 자\r\n□ 채용예정일부터 현업 전일근무가 가능한 자",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-10T02:17:10.101Z"
-    },
-    {
-      "sn": 304286,
-      "orgName": "한국보훈복지의료공단",
-      "orgCode": "C0203",
-      "title": "[대구보훈요양원] 2026년 제6차 정규직 요양보호직 공개채용 공고",
-      "startDate": "2026-08-26",
-      "endDate": "2026-09-09",
-      "hireTypeNm": "정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "대구",
-      "ncsNm": "사회복지.종교",
-      "jobTrack": "보건복지",
-      "totalCount": 4,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://www.bohun.or.kr/dgcare/na/ntt/selectNttInfo.do?mi=34010&bbsId=1368&bbsSysId=dgcare&nttSn=188838",
-      "aplyQlfcCn": "- 요양보호사 자격증 소지자\r\n ※ 합격증 소지자 지원가능(최초 임용예정일 이전 자격증 제출 필수)\r\n- 3교대 근무 가능자\r\n- 남성의 경우 병역을 필하였거나 면제된 자\r\n- 인사규정 제18조 결격사유에 해당하지 않는 자\r\n- 정년(60세)이 도래하지 않은 자",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-10T02:17:10.101Z"
-    },
-    {
-      "sn": 304261,
-      "orgName": "국립공원공단",
-      "orgCode": "C0021",
-      "title": "[북한산] 2026년 북한산국립공원사무소 국립공원지킴이 모집 공고(5차)",
-      "startDate": "2026-08-26",
-      "endDate": "2026-09-09",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "서울,경기",
-      "ncsNm": "환경.에너지.안전",
-      "jobTrack": "시설",
-      "totalCount": 6,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM019667",
-      "aplyQlfcCn": "-학력, 전공, 나이 제한 없음(만18세 이상)\r\n-공단 인사규정 제18조(결격사유)에 해당되지 않는 자\r\n-소득, 자산 기준 초과자는 참여 제한(공고문 참고)\r\n-직접일자리사업 반복 및 중복 참여자는 참여 제한(공고문 참고)",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-10T02:17:10.101Z"
-    },
     {
       "sn": 304332,
       "orgName": "한국전력공사",
