@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:32:35.685Z",
-  "count": 58,
+  "updatedAt": "2026-12-23T04:09:42.710Z",
+  "count": 59,
   "highSchoolCount": 2,
   "items": [
     {
@@ -748,6 +748,30 @@
       "isExcludedHireType": false
     },
     {
+      "sn": 308299,
+      "orgName": "국립공원공단",
+      "orgCode": "C0021",
+      "title": "[덕유산] 덕유산국립공원 겨울성수기 한시인력(수익시설) 직원 채용 공고",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-28",
+      "hireTypeNm": "비정규직",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "전북",
+      "ncsNm": "환경.에너지.안전",
+      "jobTrack": "시설",
+      "totalCount": 3,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "N",
+      "daysLeft": 5,
+      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020202",
+      "aplyQlfcCn": "- 공단 인사규정 제18조(결격사유)에 해당되지 않는 자\r\n- 근무시작(예정)일부터 근무 가능한 자\r\n- 전공, 학력, 연령 제한 없음\r\n",
+      "isExcludedHireType": false
+    },
+    {
       "sn": 308265,
       "orgName": "한국보훈복지의료공단",
       "orgCode": "C0203",
@@ -1400,110 +1424,6 @@
     }
   ],
   "closedItems": [
-    {
-      "sn": 304777,
-      "orgName": "한국전력공사",
-      "orgCode": "C0247",
-      "title": "2026년 부산울산본부 장애인 체육선수 인턴 채용공고",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-23",
-      "hireTypeNm": "청년인턴(체험형)",
-      "recrutSeNm": "신입",
-      "workRgnNm": "부산",
-      "ncsNm": "이용.숙박.여행.오락.스포츠",
-      "jobTrack": "서비스",
-      "totalCount": 2,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "http://recruit.kepco.co.kr/sangsi/",
-      "aplyQlfcCn": "1. (자격요건) \r\n  - 장애인고용촉진 및 직업재활법 제2조 및 동법시행령 제3조 해당자\r\n  - 부산광역시 장애인체육회에 선수로 등록된 자\r\n    ※ 채용공고 마감일 기준\r\n2. (학력/연령) 제한 없음\r\n3. (병역) 병역법 제76조에서 정한 병역의무 불이행 사실이 없는 자\r\n4. (기타) 한국전력공사 인사관리규정 제11조의 결격사유가 없고, 회사가 정한 입사일부터 즉시 근무 가능한 자\r\n\r\n※ 자세한 사항은 첨부파일의 모집요강 참조",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-24T02:23:53.032Z"
-    },
-    {
-      "sn": 304787,
-      "orgName": "한국수자원공사",
-      "orgCode": "C0221",
-      "title": "[한국수자원공사] 파주수도지사 특수직(기술관리_건설사업) 채용 공고",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-23",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "경기",
-      "ncsNm": "사업관리,건설,기계,전기.전자,정보통신,환경.에너지.안전",
-      "jobTrack": "사무",
-      "totalCount": 2,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://k-water.recruiter.co.kr",
-      "aplyQlfcCn": "□ 연령, 성별, 학력 제한 없음\r\n□ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외)\r\n□ 우리 공사 인사규정에 의한 결격사유가 없는 자\r\n□ 채용예정일부터 현업 전일근무가 가능한 자",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-24T02:23:53.032Z"
-    },
-    {
-      "sn": 304726,
-      "orgName": "한전KDN",
-      "orgCode": "C0306",
-      "title": "한전KDN(주) 진주지사 배전분야 비정규직 모집공고",
-      "startDate": "2026-09-09",
-      "endDate": "2026-09-23",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "경남",
-      "ncsNm": "전기.전자,정보통신",
-      "jobTrack": "전기",
-      "totalCount": 1,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "없음.",
-      "aplyQlfcCn": "- 해당분야 현장의 시공과 관련한 단순작업, 자재운반, 교통통제, 작업준비 등 보조업무 수행이 가능한 자\r\n- 배전주 승주없이 단말장치 시공업무 수행이 가능한 자",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-24T02:23:53.032Z"
-    },
-    {
-      "sn": 304931,
-      "orgName": "국립공원공단",
-      "orgCode": "C0021",
-      "title": "[보전원] 국립공원야생생물보전원 국립공원지킴이(한시인력) 2차 채용",
-      "startDate": "2026-09-14",
-      "endDate": "2026-09-23",
-      "hireTypeNm": "비정규직",
-      "recrutSeNm": "신입+경력",
-      "workRgnNm": "전남광주,경북",
-      "ncsNm": "경비.청소,건설",
-      "jobTrack": "시설",
-      "totalCount": 2,
-      "eduCondNm": [
-        "학력무관"
-      ],
-      "isHighSchoolTrack": false,
-      "hsTrackDetectedFromText": false,
-      "replImprYn": "N",
-      "daysLeft": 0,
-      "srcUrl": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM019753",
-      "aplyQlfcCn": "-학력, 전공, 나이 제한 없음\r\n-공단 인사규정 제18조(결격사유)에 해당되지 않는 자\r\n-소득, 자산 기준 초과자는 참여 제한(공고문 참고)\r\n-직접일자리사업 반복 및 중복 참여자는 참여 제한(공고문 참고)",
-      "isExcludedHireType": false,
-      "status": "마감",
-      "closedAt": "2026-09-24T02:23:53.032Z"
-    },
     {
       "sn": 304849,
       "orgName": "한전KDN",
