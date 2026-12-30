@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:00:05.976Z",
-  "count": 36,
+  "updatedAt": "2026-12-30T04:18:08.824Z",
+  "count": 38,
   "highSchoolCount": 2,
   "items": [
     {
@@ -387,6 +387,55 @@
       "daysLeft": 5,
       "srcUrl": "https://www.comwel.or.kr/recruit/hp/main.do",
       "aplyQlfcCn": "ㅇ 채용분야별 응시자격 : 외과 전문의 자격 소지자\r\n* 응시자격은 응시원서 마감일 기준\r\nㅇ 병역사항: 「병역법」 제76조에서 정한 병역의무 불이행 사실이 없는자\r\n※ 현재 군복무 중인 경우 임용예정일 이전 전역이 가능한자\r\nㅇ 기타: 임용예정일 즉시 근무가 가능한 자\r\n※ 임용예정일은 공단 사정에 따라 변경될 수 있음\r\nㅇ 연령요건 : 제한없음",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 308489,
+      "orgName": "한국장애인고용공단",
+      "orgCode": "C0242",
+      "title": "[한국장애인고용공단 경기서부지사] 대체근로자(체험형 청년인턴) 채용 공고",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "hireTypeNm": "비정규직,청년인턴(체험형)",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "경기",
+      "ncsNm": "경영.회계.사무,사회복지.종교",
+      "jobTrack": "사무",
+      "totalCount": 1,
+      "eduCondNm": [
+        "학력무관"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "Y",
+      "daysLeft": 7,
+      "srcUrl": "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+      "aplyQlfcCn": " ○ 해당 직급의 전반적인 업무 수행이 가능한 자\r\n ○ 임용 예정일 기준 만 34세 이하인 자*\r\n  * 「청년고용촉진 특별법 시행령」제2조에 따른 청년 미취업자. 단, 「제대군인지원에 관한 법률」에 따른 제대군인 복무기간별 청년\r\n      응시 연령 연장에 따라 2년 이상: 만 37세 이하, 1년 이상 2년 미만: 만 36세 이하, 1년 미만: 만 35세 이하\r\n ※ 자세한 사항은 첨부된 채용공고문 참고",
+      "isExcludedHireType": false
+    },
+    {
+      "sn": 308488,
+      "orgName": "한국장애인고용공단",
+      "orgCode": "C0242",
+      "title": "[한국장애인고용공단 경기동부지사] 대체근로자(체험형 청년인턴) 채용 공고",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-06",
+      "hireTypeNm": "비정규직,청년인턴(체험형)",
+      "recrutSeNm": "신입+경력",
+      "workRgnNm": "경기",
+      "ncsNm": "경영.회계.사무,사회복지.종교",
+      "jobTrack": "사무",
+      "totalCount": 3,
+      "eduCondNm": [
+        "학력무관",
+        "대졸(4년)"
+      ],
+      "isHighSchoolTrack": false,
+      "hsTrackDetectedFromText": false,
+      "replImprYn": "Y",
+      "daysLeft": 7,
+      "srcUrl": "https://www.kead.or.kr/bbs/deptgongji/bbsPage.do?menuId=MENU0895",
+      "aplyQlfcCn": " 가. 취업지원상담사 대체 근로자(체험형 청년인턴)\r\n  ○ 임용 예정일 기준 만 34세 이하인 자*\r\n   * 「청년고용촉진 특별법 시행령」제2조에 따른 청년 미취업자. 단, 「제대군인지원에 관한 법률」에 따른 제대군인 복무기간별 청년\r\n      응시 연령 연장에 따라 2년 이상: 만 37세 이하, 1년 이상 2년 미만: 만 36세 이하, 1년 미만: 만 35세 이하\r\n  ○ 아래 기준 하나를 충족하는 자\r\n   1) 해당 전문분야(사회복지, 직업재활, 심리, 상담, 특수교육 관련분야) 학사 학위 이상 취득자 또는 관련분야 자격증* 소지자\r\n     * 장애인재활상담사, 사회복지사, 직업상담사, 청소년상담사, 평생교육사, 상담심리사, 정신보건사회복지사, 정신보건임상심리사, 특수교사, 직업훈련교사, 공인노무사\r\n   2) 공단 사무지원직*으로 4년 이상 재직한 자\r\n     * 취업지원상담사, 직업훈련상담사, 보조공학상담사, 전산관리원\r\n\r\n 나. 일반직A, 일반직B 대체 근로자(체험형 청년인턴)\r\n  ○ 임용 예정일 기준 만 34세 이하인 자*\r\n   * 「청년고용촉진 특별법 시행령」제2조에 따른 청년 미취업자. 단, 「제대군인지원에 관한 법률」에 따른 제대군인 복무기간별 청년\r\n      응시 연령 연장에 따라 2년 이상: 만 37세 이하, 1년 이상 2년 미만: 만 36세 이하, 1년 미만: 만 35세 이하\r\n  ○ 해당 직급의 전반적인 업무 수행이 가능한 자\r\n ※ 자세한 사항은 첨부된 채용공고문 참고",
       "isExcludedHireType": false
     },
     {
